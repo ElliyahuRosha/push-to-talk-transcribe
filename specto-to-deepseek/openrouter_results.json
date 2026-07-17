@@ -1,0 +1,82 @@
+{
+  "meta/muse-spark-1.1": {
+    "ok": false,
+    "error": "403: {\"error\":{\"message\":\"Key limit exceeded (total limit). Manage it using https://openrouter.ai/workspaces/default/keys/9493750d3e720620db89ac333cfee1cc0701ec2f4ad8a3c2fed798abc58ef2f2\",\"code\":403}}"
+  },
+  "google/gemini-3.5-flash": {
+    "ok": false,
+    "error": "403: {\"error\":{\"message\":\"Key limit exceeded (total limit). Manage it using https://openrouter.ai/workspaces/default/keys/9493750d3e720620db89ac333cfee1cc0701ec2f4ad8a3c2fed798abc58ef2f2\",\"code\":403}}"
+  },
+  "google/gemini-3.1-flash-lite": {
+    "ok": false,
+    "error": "403: {\"error\":{\"message\":\"Key limit exceeded (total limit). Manage it using https://openrouter.ai/workspaces/default/keys/9493750d3e720620db89ac333cfee1cc0701ec2f4ad8a3c2fed798abc58ef2f2\",\"code\":403}}"
+  },
+  "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free": {
+    "ok": false,
+    "error": "402: {\"error\":{\"message\":\"This request requires at least $0.50 in balance for audio\",\"code\":402,\"metadata\":{\"provider_name\":null}},\"user_id\":\"user_38l0GivOqTnzZB8jfHIrAZqTKRN\"}"
+  },
+  "google/gemini-pro-latest": {
+    "ok": false,
+    "error": "400: {\"error\":{\"message\":\"google/gemini-pro-latest is not a valid model ID\",\"code\":400},\"user_id\":\"user_38l0GivOqTnzZB8jfHIrAZqTKRN\"}"
+  },
+  "google/gemini-flash-latest": {
+    "ok": false,
+    "error": "400: {\"error\":{\"message\":\"google/gemini-flash-latest is not a valid model ID\",\"code\":400},\"user_id\":\"user_38l0GivOqTnzZB8jfHIrAZqTKRN\"}"
+  },
+  "xiaomi/mimo-v2.5": {
+    "ok": false,
+    "error": "403: {\"error\":{\"message\":\"Key limit exceeded (total limit). Manage it using https://openrouter.ai/workspaces/default/keys/9493750d3e720620db89ac333cfee1cc0701ec2f4ad8a3c2fed798abc58ef2f2\",\"code\":403}}"
+  },
+  "google/gemini-3.1-flash-lite-preview": {
+    "ok": false,
+    "error": "403: {\"error\":{\"message\":\"Key limit exceeded (total limit). Manage it using https://openrouter.ai/workspaces/default/keys/9493750d3e720620db89ac333cfee1cc0701ec2f4ad8a3c2fed798abc58ef2f2\",\"code\":403}}"
+  },
+  "google/gemini-3.1-pro-preview-customtools": {
+    "ok": false,
+    "error": "403: {\"error\":{\"message\":\"Key limit exceeded (total limit). Manage it using https://openrouter.ai/workspaces/default/keys/9493750d3e720620db89ac333cfee1cc0701ec2f4ad8a3c2fed798abc58ef2f2\",\"code\":403}}"
+  },
+  "google/gemini-3.1-pro-preview": {
+    "ok": false,
+    "error": "403: {\"error\":{\"message\":\"Key limit exceeded (total limit). Manage it using https://openrouter.ai/workspaces/default/keys/9493750d3e720620db89ac333cfee1cc0701ec2f4ad8a3c2fed798abc58ef2f2\",\"code\":403}}"
+  },
+  "openai/gpt-audio": {
+    "ok": false,
+    "error": "403: {\"error\":{\"message\":\"Key limit exceeded (total limit). Manage it using https://openrouter.ai/workspaces/default/keys/9493750d3e720620db89ac333cfee1cc0701ec2f4ad8a3c2fed798abc58ef2f2\",\"code\":403}}"
+  },
+  "openai/gpt-audio-mini": {
+    "ok": false,
+    "error": "403: {\"error\":{\"message\":\"Key limit exceeded (total limit). Manage it using https://openrouter.ai/workspaces/default/keys/9493750d3e720620db89ac333cfee1cc0701ec2f4ad8a3c2fed798abc58ef2f2\",\"code\":403}}"
+  },
+  "google/gemini-3-flash-preview": {
+    "ok": false,
+    "error": "403: {\"error\":{\"message\":\"Key limit exceeded (total limit). Manage it using https://openrouter.ai/workspaces/default/keys/9493750d3e720620db89ac333cfee1cc0701ec2f4ad8a3c2fed798abc58ef2f2\",\"code\":403}}"
+  },
+  "mistralai/voxtral-small-24b-2507": {
+    "ok": false,
+    "error": "403: {\"error\":{\"message\":\"Key limit exceeded (total limit). Manage it using https://openrouter.ai/workspaces/default/keys/9493750d3e720620db89ac333cfee1cc0701ec2f4ad8a3c2fed798abc58ef2f2\",\"code\":403}}"
+  },
+  "google/gemini-2.5-flash-lite": {
+    "ok": false,
+    "error": "403: {\"error\":{\"message\":\"Key limit exceeded (total limit). Manage it using https://openrouter.ai/workspaces/default/keys/9493750d3e720620db89ac333cfee1cc0701ec2f4ad8a3c2fed798abc58ef2f2\",\"code\":403}}"
+  },
+  "google/gemini-2.5-flash": {
+    "ok": false,
+    "error": "403: {\"error\":{\"message\":\"Key limit exceeded (total limit). Manage it using https://openrouter.ai/workspaces/default/keys/9493750d3e720620db89ac333cfee1cc0701ec2f4ad8a3c2fed798abc58ef2f2\",\"code\":403}}"
+  },
+  "google/gemini-2.5-pro": {
+    "ok": false,
+    "error": "403: {\"error\":{\"message\":\"Key limit exceeded (total limit). Manage it using https://openrouter.ai/workspaces/default/keys/9493750d3e720620db89ac333cfee1cc0701ec2f4ad8a3c2fed798abc58ef2f2\",\"code\":403}}"
+  },
+  "google/gemini-2.5-pro-preview": {
+    "ok": false,
+    "error": "403: {\"error\":{\"message\":\"Key limit exceeded (total limit). Manage it using https://openrouter.ai/workspaces/default/keys/9493750d3e720620db89ac333cfee1cc0701ec2f4ad8a3c2fed798abc58ef2f2\",\"code\":403}}"
+  },
+  "google/gemini-2.5-pro-preview-05-06": {
+    "ok": false,
+    "error": "403: {\"error\":{\"message\":\"Key limit exceeded (total limit). Manage it using https://openrouter.ai/workspaces/default/keys/9493750d3e720620db89ac333cfee1cc0701ec2f4ad8a3c2fed798abc58ef2f2\",\"code\":403}}"
+  },
+  "openrouter/auto": {
+    "ok": false,
+    "error": "403: {\"error\":{\"message\":\"Key limit exceeded (total limit). Manage it using https://openrouter.ai/workspaces/default/keys/9493750d3e720620db89ac333cfee1cc0701ec2f4ad8a3c2fed798abc58ef2f2\",\"code\":403}}"
+  }
+}

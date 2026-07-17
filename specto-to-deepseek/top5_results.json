@@ -1,0 +1,147 @@
+{
+  "mistralai/voxtral-small-24b-2507": {
+    "ok": true,
+    "text": "אחר שסיים לבנות את זה, תסמלת את כל התהליך מהתחלה ועד הסוף. כלומר, תיכנס לאתר, שגבר פרוס על הריילוויי, תשתלט על הכרום כדי למלא אותו, וגם להעלות קבצים, אפילו קבצים ריקים, ותגיש את המסמך ותסתכל בלוגים, שכל הוורקפלואו עבד כמו שצריך. ואז תגיד לי להסתכל בדרייב, האם הדברים התמלאו כמו שביקשנו.",
+    "usage": {
+      "prompt_tokens": 63,
+      "completion_tokens": 141,
+      "total_tokens": 204,
+      "cost": 0.0039447,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 39,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.0039447,
+        "upstream_inference_prompt_cost": 0.0039024,
+        "upstream_inference_completions_cost": 4.23e-05
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "generation_id": "gen-1784287599-8QaZqMXYPUQ1XUWA25zT",
+    "cost_detail_error": "404: {\"error\":{\"message\":\"Generation gen-1784287599-8QaZqMXYPUQ1XUWA25zT not found\",\"code\":404}}"
+  },
+  "openai/gpt-audio": {
+    "ok": true,
+    "text": "אחרי שסיימת לבנות את זה, תסמלץ את כל התהליך מההתחלה ועד הסוף. כלומר תיכנס לאתר שכבר פרוס על ה-railway, תשתלט על החורם כדי למלא אותו, וגם להעלות קבצים, אפילו קבצים ריקים, ותגיש את המסמך ותסתכל בלוגים שכל ה-workflow עבד כמו שצריך. ואז תגיד לי להסתכל בדרייב האם הדברים התמלאו כמו שביקשנו.",
+    "usage": {
+      "prompt_tokens": 423,
+      "completion_tokens": 109,
+      "total_tokens": 532,
+      "cost": 0.013682,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 391,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.013682,
+        "upstream_inference_prompt_cost": 0.012592,
+        "upstream_inference_completions_cost": 0.00109
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "generation_id": "gen-1784287604-JTPzX4vcDBxAJ4KJA5Iu",
+    "cost_detail_error": "404: {\"error\":{\"message\":\"Generation gen-1784287604-JTPzX4vcDBxAJ4KJA5Iu not found\",\"code\":404}}"
+  },
+  "google/gemini-3.1-pro-preview": {
+    "ok": true,
+    "text": "אחרי שסיימת לבנות את זה, תסמלט את כל התהליך מההתחלה ועד הסוף. כלומר, תיכנס לאתר שכבר פרוס על ה-Railway, תשתלט על הכרום כדי למלא אותו, וגם להעלות קבצים, אפילו קבצים ריקים, ותגיש את המסמך ותסתכל בלוגים שכל הוורקפלו עבד כמו שצריך. ואז תגיד לי להסתכל בדרייב, האם הדברים התמלאו כמו שביקשנו.",
+    "usage": {
+      "prompt_tokens": 1000,
+      "completion_tokens": 2737,
+      "total_tokens": 3737,
+      "cost": 0.034844,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 980,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.034844,
+        "upstream_inference_prompt_cost": 0.002,
+        "upstream_inference_completions_cost": 0.032844
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 2606,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "generation_id": "gen-1784287609-eyGu2PEna7CAaigqH9tr",
+    "cost_detail_error": "404: {\"error\":{\"message\":\"Generation gen-1784287609-eyGu2PEna7CAaigqH9tr not found\",\"code\":404}}"
+  },
+  "google/gemini-3.1-pro-preview-customtools": {
+    "ok": true,
+    "text": "אחרי שסיימת לבנות את זה, תסמלץ את כל התהליך מההתחלה ועד הסוף. כלומר תיכנס לאתר, שכבר פרוס על הריילוויי, תשתלט על הכרום כדי למלא אותו, וגם להעלות קבצים, אפילו קבצים ריקים. ותגיש את המסמך ותסתכל בלוגים שכל הוורקפלו עבד כמו שצריך. ואז תגיד לי להסתכל בדרייב האם הדברים התמלאו כמו שביקשנו.",
+    "usage": {
+      "prompt_tokens": 1001,
+      "completion_tokens": 4361,
+      "total_tokens": 5362,
+      "cost": 0.054334,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 980,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.054334,
+        "upstream_inference_prompt_cost": 0.002002,
+        "upstream_inference_completions_cost": 0.052332
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 4229,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "generation_id": "gen-1784287634-epDrJ1yubbETcMj592nx",
+    "cost_detail_error": "404: {\"error\":{\"message\":\"Generation gen-1784287634-epDrJ1yubbETcMj592nx not found\",\"code\":404}}"
+  },
+  "google/gemini-2.5-pro": {
+    "ok": true,
+    "text": "אחרי שסיימת לבנות את זה, תסמלט את כל התהליך מהתחלה ועד הסוף. כלומר, תיכנס לאתר שכבר פרוס על Railway, תשתלט על הכרום כדי למלא אותו, וגם להעלות קבצים, אפילו קבצים ריקים, ותגיש את המסמך ותסתכל בלוגים שכל הוורקפלו עבד כמו שצריך. ואז תגידי לי להסתכל בדרייב, האם הדברים התמלאו כמו שביקשנו.",
+    "usage": {
+      "prompt_tokens": 1020,
+      "completion_tokens": 1477,
+      "total_tokens": 2497,
+      "cost": 0.016045,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 1000,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.016045,
+        "upstream_inference_prompt_cost": 0.001275,
+        "upstream_inference_completions_cost": 0.01477
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 1349,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    },
+    "generation_id": "gen-1784287671-M2cFEJgNSEHI5SIfXU3V",
+    "cost_detail_error": "404: {\"error\":{\"message\":\"Generation gen-1784287671-M2cFEJgNSEHI5SIfXU3V not found\",\"code\":404}}"
+  }
+}
