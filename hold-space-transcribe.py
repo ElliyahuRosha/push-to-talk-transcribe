@@ -9,11 +9,17 @@ from pathlib import Path
 from pynput import keyboard
 import requests
 
-HOLD_SECONDS = 1.5
+HOLD_SECONDS = 0.75
 OUT_FILE = Path.home() / "Desktop" / "tmp.txt"
 WAV_FILE = "/tmp/hold-space-recording.wav"
 OPENROUTER_API_KEY = os.environ["OPENROUTER_API_KEY"]  # export this before running
-PROMPT = "Transcribe the exact Hebrew speech in this audio. Output ONLY the transcribed Hebrew text, no explanations."
+SYSTEM_PROMPT = (
+    "You are a raw speech-to-text transcription engine, not a chat assistant. "
+    "Output ONLY the exact words spoken in the audio, verbatim, in Hebrew. "
+    "Never add a preamble, acknowledgment, explanation, or quotation marks. "
+    "Never say things like 'here is the transcription'. Your entire response IS the transcript, nothing else."
+)
+PROMPT = "Transcribe this audio."
 
 press_time = None
 recording_proc = None
@@ -44,6 +50,7 @@ def stop_and_transcribe():
     text = transcribe(WAV_FILE)
     with open(OUT_FILE, "a") as f:
         f.write(text + "\n")
+    subprocess.run(["xdotool", "type", "--clearmodifiers", "--", text])  # pastes at wherever the cursor is; no-op if nothing focused
     notify("נשמר ל-tmp.txt")
 
 
@@ -55,13 +62,16 @@ def transcribe(wav_path):
         headers={"Authorization": f"Bearer {OPENROUTER_API_KEY}", "Content-Type": "application/json"},
         json={
             "model": "openai/gpt-audio",
-            "messages": [{
-                "role": "user",
-                "content": [
-                    {"type": "text", "text": PROMPT},
-                    {"type": "input_audio", "input_audio": {"data": b64_audio, "format": "wav"}},
-                ],
-            }],
+            "messages": [
+                {"role": "system", "content": SYSTEM_PROMPT},
+                {
+                    "role": "user",
+                    "content": [
+                        {"type": "text", "text": PROMPT},
+                        {"type": "input_audio", "input_audio": {"data": b64_audio, "format": "wav"}},
+                    ],
+                },
+            ],
         },
         timeout=60,
     )
