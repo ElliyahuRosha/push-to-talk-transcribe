@@ -30,3 +30,6 @@ EOF
 echo ""
 echo "Done. Runs automatically on next login."
 echo "To start it now: python3 $DIR/hold-space-transcribe.py &"
+echo ""
+echo "Note: transcription is hardcoded to Hebrew (SYSTEM_PROMPT in hold-space-transcribe.py)."
+echo "If you speak another language, edit SYSTEM_PROMPT and remove 'in Hebrew' first — see README."
