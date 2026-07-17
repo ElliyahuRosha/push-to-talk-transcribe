@@ -112,8 +112,15 @@ imported or referenced by `hold-space-transcribe.py`.
 | Hold threshold | `HOLD_SECONDS` constant in `hold-space-transcribe.py` (default `0.75`) |
 | Output file | `OUT_FILE` constant (default `~/Desktop/tmp.txt`) |
 | API key | `~/.config/hold-space-transcribe/api_key`, or `OPENROUTER_API_KEY` env var (takes priority) |
+| Transcription language | `SYSTEM_PROMPT` constant — currently forces Hebrew output ("...verbatim, **in Hebrew**") |
 
 No config file/CLI flags yet — edit the constants directly.
+
+### Changing the transcription language
+
+`SYSTEM_PROMPT` explicitly instructs the model to output Hebrew, always — this isn't language auto-detection. It's intentional for this fork's use case (Hebrew with occasional English code-switching, which the model handles natively — see Key Features). **If you speak another language, transcripts will come out wrong**: the model will try to force Hebrew onto audio that isn't Hebrew, instead of transcribing your language faithfully.
+
+To transcribe in your own language (or auto-detect), edit `SYSTEM_PROMPT` in `hold-space-transcribe.py` and remove `"in Hebrew"` — the model will then transcribe verbatim in whatever language it detects.
 
 ## Known Limitations
 
