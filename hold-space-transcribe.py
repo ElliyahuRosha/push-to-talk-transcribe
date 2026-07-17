@@ -12,7 +12,9 @@ import requests
 HOLD_SECONDS = 0.75
 OUT_FILE = Path.home() / "Desktop" / "tmp.txt"
 WAV_FILE = "/tmp/hold-space-recording.wav"
-OPENROUTER_API_KEY = os.environ["OPENROUTER_API_KEY"]  # export this before running
+KEY_FILE = Path.home() / ".config" / "hold-space-transcribe" / "api_key"
+# env var wins for interactive/manual runs; setup.sh writes KEY_FILE for autostart, where no shell has exported anything
+OPENROUTER_API_KEY = os.environ.get("OPENROUTER_API_KEY") or KEY_FILE.read_text().strip()
 SYSTEM_PROMPT = (
     "You are a raw speech-to-text transcription engine, not a chat assistant. "
     "Output ONLY the exact words spoken in the audio, verbatim, in Hebrew. "
